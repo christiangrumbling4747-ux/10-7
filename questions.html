@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    // 1. Remove even elements from array
+    function removeEven(arr) {
+        return arr.filter(function(num) {
+            return num % 2 !== 0;
+        });
+    }
+
+    // 2. Remove duplicates from array using Set
+    function removeDuplicates(arr) {
+        return Array.from(new Set(arr));
+    }
+
+    // 3. Check if array contains a particular number
+    function check(arr, num) {
+        return arr.includes(num);
+    }
+
+    // 4. Create object for each number with ASCII character
+    function numObj(arr) {
+        return arr.map(function(n) {
+            var obj = {};
+            obj[n.toString()] = String.fromCharCode(n);
+            return obj;
+        });
+    }
+    </script>
+</body>
+</html>
